@@ -1,8 +1,8 @@
 Reflexión sobre decisiones responsables – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Edgar Stick López Murcia
+Fecha:  2/05/2026
+Nombre de la rama: Edgar_Lopez
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,16 @@ En tu respuesta menciona al menos dos de estas ideas:
 - convivencia en internet
 
 Respuesta:
+
+todos nosotros si queremos ser buenos ciudadanos digitales debemos 
+tomar decisiones responsables y verificar la información antes
+de compartirla, para evitar contribuir en la desinformación o posibles
+problemas en nuestra comunidad o en el internet, lo que ayuda a fortalecer
+la confianza comunitaria mientras compartimos contenido seguro.
+El usar un lenguaje claro en nuestras publicación de contenido y 
+paginas que desarrollemos para la comunidad o personas en general nos permite
+mejorar la participación ciudadana  integrando a todas las personas, y 
+es por todo lo anterior que ser un buen ciudadano digital nos ayuda a prevenir 
+la desinformación, tener responsabilidad digital y contribuye a una buena convivencia en internet.
+
+
