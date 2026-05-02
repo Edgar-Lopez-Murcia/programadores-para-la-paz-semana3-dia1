@@ -1,7 +1,7 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
 Nombre del estudiante: Edgar Stick López Murcia
-Fecha:  2/05/2026
+Fecha: 2/05/2026
 Nombre de la rama: Edgar_Lopez
 
 Responde con tus propias palabras.

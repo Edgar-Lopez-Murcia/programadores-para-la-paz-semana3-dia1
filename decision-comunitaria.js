@@ -2,7 +2,6 @@ const propuesta = "Mejorar la comunicación del barrio"
 let tieneLenguajeClaro = false
 let pideDatosNecesarios = true
 
-
 console.log("Revisión de propuesta comunitaria")
 console.log("Propuesta:", propuesta)
 
